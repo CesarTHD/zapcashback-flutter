@@ -1,0 +1,5 @@
+{
+  "SUPABASE_URL": "https://SEU-PROJETO.supabase.co",
+  "SUPABASE_ANON_KEY": "chave-anon-publica-do-supabase",
+  "SAT_API_URL": "http://127.0.0.1:3333"
+}
